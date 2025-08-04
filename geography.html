@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>National Geographic</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      font-family: 'Georgia', serif;
+      color: #333;
+      background-color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      background-color: #f7e300; /* National Geographic yellow */
+      padding: 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 4px solid #333;
+    }
+
+    header .logo {
+      font-size: 2rem;
+      font-weight: 900;
+      font-family: 'Arial Black', Arial, sans-serif;
+      color: #000;
+      letter-spacing: 3px;
+      margin-left: 20px;
+      user-select: none;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin-right: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      font-weight: 700;
+      color: #333;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      color: #f7e300;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      height: 90vh;
+      background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+      padding-left: 60px;
+      padding-right: 20px;
+    }
+
+    .hero h1 {
+      font-size: 4rem;
+      max-width: 700px;
+      margin-bottom: 20px;
+      font-weight: 900;
+      line-height: 1.1;
+      user-select: none;
+    }
+
+    .hero p {
+      font-size: 1.5rem;
+      max-width: 500px;
+      margin-bottom: 40px;
+      user-select: none;
+    }
+
+    .hero button {
+      background-color: #f7e300;
+      border: none;
+      padding: 15px 40px;
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: #000;
+      cursor: pointer;
+      border-radius: 5px;
+      width: max-content;
+      user-select: none;
+      transition: background-color 0.3s ease;
+      box-shadow: 0 5px 15px rgba(247, 227, 0, 0.5);
+    }
+
+    .hero button:hover {
+      background-color: #e6d500;
+    }
+
+    /* Featured Articles */
+    .featured-articles {
+      padding: 60px 0;
+      background-color: #fafafa;
+    }
+
+    .featured-articles h2 {
+      text-align: center;
+      font-size: 2.8rem;
+      margin-bottom: 40px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      color: #333;
+    }
+
+    .articles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+      gap: 30px;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .article-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .article-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+    }
+
+    .article-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .article-content {
+      padding: 20px;
+    }
+
+    .article-title {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .article-desc {
+      font-size: 1rem;
+      color: #555;
+      line-height: 1.4;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #333;
+      color: #ddd;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 0.9rem;
+      user-select: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero {
+        height: 60vh;
+        padding-left: 30px;
+      }
+      .hero h1 {
+        font-size: 2.8rem;
+      }
+      .hero p {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">NATIONAL GEOGRAPHIC</div>
+    <nav>
+      <ul>
+        <li><a href="#">Explore</a></li>
+        <li><a href="#">Photography</a></li>
+        <li><a href="#">Science</a></li>
+        <li><a href="#">Travel</a></li>
+        <li><a href="#">Shop</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Discover the World’s Wonders</h1>
+    <p>Explore stunning photography, captivating stories, and in-depth science from every corner of the globe.</p>
+    <button>Explore Now</button>
+  </section>
+
+  <section class="featured-articles">
+    <h2>Featured Stories</h2>
+    <div class="articles-grid">
+      <div class="article-card">
+        <img class="article-img" src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=600&q=80" alt="Rainforest" />
+        <div class="article-content">
+          <h3 class="article-title">Inside the Amazon Rainforest</h3>
+          <p class="article-desc">A deep dive into the biodiversity and the urgent conservation efforts of the Amazon jungle.</p>
+        </div>
+      </div>
+      <div class="article-card">
+        <img class="article-img" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=600&q=80" alt="Desert Landscape" />
+        <div class="article-content">
+          <h3 class="article-title">Surviving the Sahara</h3>
+          <p class="article-desc">How life thrives in the harshest desert environments on Earth.</p>
+        </div>
+      </div>
+      <div class="article-card">
+        <img class="article-img" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=600&q=80" alt="Underwater Reef" />
+        <div class="article-content">
+          <h3 class="article-title">The Colorful Coral Reefs</h3>
+          <p class="article-desc">Explore the vibrant ecosystems beneath the waves that sustain marine life.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 National Geographic Society. All rights reserved.
+  </footer>
+
+</body>
+</html>
